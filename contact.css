@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: rgb(50, 99, 205);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+.contact {
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+  padding: 20px;
+}
+
+.contact h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.contact p {
+  font-size: 15px;
+  color: white;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: #0d1325;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.card label {
+  display: block;
+  text-align: left;
+  margin: 15px 0 5px;
+  font-size: 14px;
+}
+
+.card input,
+.card textarea {
+  width: 100%;
+  padding: 12px;
+  background: transparent;
+  border: 1px solid #1e2747;
+  border-radius: 8px;
+  color: #fff;
+  outline: none;
+}
+
+.card textarea {
+  height: 120px;
+  resize: none;
+}
+
+.card input::placeholder,
+.card textarea::placeholder {
+  color: #777;
+}
+
+button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: black;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.whatsapp {
+  display: inline-block;
+  margin-top: 25px;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+/* 📱 MOBILE (phones) */
+@media (max-width: 600px) {
+
+  body {
+    align-items: flex-start;
+    padding-top: 30px;
+  }
+
+  .contact {
+    padding: 15px;
+  }
+
+  .contact h1 {
+    font-size: 28px;
+  }
+
+  .contact p {
+    font-size: 14px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .card input,
+  .card textarea {
+    font-size: 14px;
+  }
+
+  button {
+    font-size: 15px;
+    padding: 12px;
+  }
+
+  .whatsapp {
+    font-size: 15px;
+  }
+}
